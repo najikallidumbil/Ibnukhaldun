@@ -51,6 +51,36 @@ export const flashcardsData: Flashcard[] = [
       ar: 'الضرائب المعتدلة تنشط الإنتاج وتزيد الإيرادات، بينما الضرائب المفرطة تقتل الحافز وتقلص الحصيلة.',
     },
   },
+  {
+    id: 'fc-6',
+    arabicTerm: 'العمران البدوي والحضري',
+    front: { ml: 'ബദവിയും ഹളരിയും തമ്മിലുള്ള വ്യത്യാസം എന്ത്?', en: 'What distinguishes Badawi from Hadari civilization?', ar: 'ما الفرق بين العمران البدوي والعمران الحضري؟' },
+    back: {
+      ml: 'ബദവി (ഗ്രാമീണ/നാടോടി) സമൂഹം അടിസ്ഥാന ആവശ്യങ്ങളിലും ശക്തമായ കൂട്ടായ്മയിലും ജീവിക്കുന്നു; ഹളരി (നഗര) സമൂഹത്തിൽ തൊഴിൽ വിഭജനവും കലയും ശാസ്ത്രവും ആഡംബരവും വളരുന്നു.',
+      en: 'Badawi (rural/nomadic) life centers on necessities and strong solidarity; Hadari (sedentary urban) life develops division of labor, crafts, sciences, and luxury.',
+      ar: 'العمران البدوي يقتصر على الضروري ويتميز بقوة العصبية، بينما العمران الحضري يزدهر فيه تقسيم العمل والعلوم والترف.',
+    },
+  },
+  {
+    id: 'fc-7',
+    arabicTerm: 'الظلم مؤذن بخراب العمران',
+    front: { ml: 'ഭരണനീതിയെക്കുറിച്ചുള്ള ഇബ്നു ഖൽദൂന്റെ പ്രസിദ്ധ വാക്യം എന്ത്?', en: 'What is Ibn Khaldun’s famous maxim on injustice?', ar: 'ما معنى قاعدة «الظلم مؤذن بخراب العمران»؟' },
+    back: {
+      ml: 'അനീതിയും സ്വത്ത് അപഹരണവും ജനങ്ങളുടെ അധ്വാനോത്സാഹം നശിപ്പിക്കുകയും നാഗരികതയുടെ തകർച്ചയ്ക്ക് വഴിയൊരുക്കുകയും ചെയ്യുന്നു.',
+      en: 'Injustice—especially confiscation of property and forced labor—destroys economic incentive and leads directly to the ruin of civilization.',
+      ar: 'الظلم ومصادرة الأموال يقتلان حافز العمل والإنتاج، مما يؤدي حتماً إلى انهيار العمران.',
+    },
+  },
+  {
+    id: 'fc-8',
+    arabicTerm: 'ظاهر التاريخ وباطنه',
+    front: { ml: 'ചരിത്രത്തിന്റെ "ളാഹിറും" "ബാത്വിനും" എന്താണ്?', en: 'What are the outer (Zahir) and inner (Batin) dimensions of history?', ar: 'ما الفرق بين ظاهر التاريخ وباطنه؟' },
+    back: {
+      ml: 'ളാഹിർ എന്നത് സംഭവങ്ങളുടെയും രാജവംശങ്ങളുടെയും ബാഹ്യ വിവരണമാണ്; ബാത്വിൻ എന്നത് സംഭവങ്ങളുടെ സാമൂഹികവും സാമ്പത്തികവുമായ കാരണങ്ങളുടെ ശാസ്ത്രീയ അന്വേഷണമാണ്.',
+      en: 'Zahir is the surface chronicle of events and dynasties; Batin is the critical, causal investigation of social and economic laws.',
+      ar: 'الظاهر هو مجرد سرد الأخبار، أما الباطن فهو التحقيق والتعليل لأسباب الوقائع وطبائع العمران.',
+    },
+  },
 ];
 
 export const quizQuestions: QuizQuestion[] = [
@@ -152,6 +182,66 @@ export const quizQuestions: QuizQuestion[] = [
       ml: 'ആർതർ ലാഫർ തന്റെ പ്രബന്ധത്തിൽ ഇബ്നു ഖൽദൂനെ ഉദ്ധരിച്ചുകൊണ്ട്, നികുതിയും വരുമാനവും തമ്മിലുള്ള ബന്ധം 14-ാം നൂറ്റാണ്ടിൽ തന്നെ അദ്ദേഹം വിശദീകരിച്ചിരുന്നുവെന്ന് വ്യക്തമാക്കി.',
       en: 'Arthur Laffer explicitly cited Ibn Khaldun in his 2004 essay on the Laffer Curve.',
       ar: 'استشهد آرثر لافر بابن خلدون صراحة في مقالته حول منحنى لافر عام ٢٠٠٤.',
+    },
+  },
+  {
+    id: 'q6',
+    question: {
+      ml: 'തത്ത്വചിന്തയിലും തർക്കശാസ്ത്രത്തിലും ഇബ്നു ഖൽദൂന്റെ ഏറ്റവും പ്രധാനപ്പെട്ട ഗുരു ആരായിരുന്നു?',
+      en: 'Who was Ibn Khaldun’s foremost teacher in logic, mathematics, and philosophy?',
+      ar: 'من كان أبرز شيوخ ابن خلدون في المنطق والرياضيات والفلسفة؟',
+    },
+    options: [
+      { ml: 'മുഹമ്മദ് ഇബ്നു ഇബ്രാഹിം അൽ-ആബിലി', en: 'Muhammad ibn Ibrahim al-Abili', ar: 'محمد بن إبراهيم الآبلي' },
+      { ml: 'ഇബ്നു സീന', en: 'Ibn Sina', ar: 'ابن سينا' },
+      { ml: 'അൽ-ഗസ്സാലി', en: 'Al-Ghazali', ar: 'الغزالي' },
+      { ml: 'അൽ-ബിറൂനി', en: 'Al-Biruni', ar: 'البيروني' },
+    ],
+    correctIndex: 0,
+    explanation: {
+      ml: '1347-ൽ ടുണീസിൽ എത്തിയ പ്രശസ്ത പണ്ഡിതൻ അൽ-ആബിലിയാണ് ഇബ്നു ഖൽദൂനെ തർക്കശാസ്ത്രവും ഗണിതവും തത്ത്വചിന്തയും പഠിപ്പിച്ചത്.',
+      en: 'Al-Abili mentored Ibn Khaldun in Tunis for three years after 1347.',
+      ar: 'تتلمذ ابن خلدون في تونس على يد العلامة محمد بن إبراهيم الآبلي.',
+    },
+  },
+  {
+    id: 'q7',
+    question: {
+      ml: 'ഈജിപ്തിൽ ഇബ്നു ഖൽദൂൻ ഏത് ഉന്നത ന്യായാധിപ പദവിയാണ് ആറ് തവണ വഹിച്ചത്?',
+      en: 'Which high judicial office did Ibn Khaldun hold six times in Mamluk Cairo?',
+      ar: 'ما المنصب القضائي الرفيع الذي تولاه ابن خلدون ست مرات في القاهرة المملوكية؟',
+    },
+    options: [
+      { ml: 'ഹനഫി മുഖ്യ ഖാളി', en: 'Chief Hanafi Judge', ar: 'قاضي قضاة الحنفية' },
+      { ml: 'മാലികി മുഖ്യ ന്യായാധിപൻ (ഖാളി അൽ-ഖുളാത്ത്)', en: 'Chief Maliki Judge (Qadi al-Qudat)', ar: 'قاضي قضاة المالكية' },
+      { ml: 'സുൽത്താന്റെ സൈനിക മേധാവി', en: 'Commander of the Army', ar: 'قائد الجيش' },
+      { ml: 'ട്യൂണിസ് ഗവർണർ', en: 'Governor of Tunis', ar: 'والي تونس' },
+    ],
+    correctIndex: 1,
+    explanation: {
+      ml: '1384 മുതൽ 1406 വരെയുള്ള കാലയളവിൽ സുൽത്താൻ ബർഖൂഖും പിൻഗാമികളും അദ്ദേഹത്തെ ആറ് തവണ മാലികി മുഖ്യ ഖാളിയായി നിയമിച്ചു.',
+      en: 'Between 1384 and 1406, Ibn Khaldun served six terms as Chief Maliki Judge of Egypt.',
+      ar: 'تولى منصب قاضي قضاة المالكية في مصر ست مرات بين عامي ١٣٨٤ و١٤٠٦م.',
+    },
+  },
+  {
+    id: 'q8',
+    question: {
+      ml: 'അൽ-മുഖദ്ദിമയെ "എക്കാലത്തെയും ഏതൊരു മനസ്സും സൃഷ്ടിച്ചതിൽ വെച്ച് ഏറ്റവും മഹത്തായ ചരിത്രതത്ത്വചിന്താ കൃതി" എന്ന് പ്രശംസിച്ച ചരിത്രകാരൻ ആരാണ്?',
+      en: 'Which 20th-century historian called Al-Muqaddimah "the greatest work of its kind ever created by any mind in any time or place"?',
+      ar: 'من المؤرخ البريطاني الذي وصف «المقدمة» بأنها أعظم عمل في فلسفة التاريخ أبدعه عقل بشري؟',
+    },
+    options: [
+      { ml: 'ആർനോൾഡ് ടോയ്ൻബി', en: 'Arnold J. Toynbee', ar: 'أرنولد توينبي' },
+      { ml: 'എഡ്വേർഡ് ഗിബ്ബൺ', en: 'Edward Gibbon', ar: 'إدوارد جيبون' },
+      { ml: 'ലിയോപോൾഡ് വോൺ റാങ്കെ', en: 'Leopold von Ranke', ar: 'ليوبولد فون رانكه' },
+      { ml: 'ഹെറോഡോട്ടസ്', en: 'Herodotus', ar: 'هيرودوت' },
+    ],
+    correctIndex: 0,
+    explanation: {
+      ml: 'ബ്രിട്ടീഷ് ചരിത്രകാരനായ ആർനോൾഡ് ടോയ്ൻബി തന്റെ "എ സ്റ്റഡി ഓഫ് ഹിസ്റ്ററി" എന്ന കൃതിയിലാണ് ഈ പ്രശംസ രേഖപ്പെടുത്തിയത്.',
+      en: 'British historian Arnold J. Toynbee wrote this famous tribute in A Study of History.',
+      ar: 'أشاد المؤرخ أرنولد توينبي بمقدمة ابن خلدون في موسوعته «دراسة للتاريخ».',
     },
   },
 ];
@@ -269,6 +359,54 @@ export const glossaryTerms: GlossaryTerm[] = [
       ml: 'സമൂഹത്തിലെ അക്രമവും അരാജകത്വവും തടയാൻ ആവശ്യമായ ഭരണകൂട അധികാരം.',
       en: 'A sovereign restraining authority necessary to prevent mutual aggression and maintain order in society.',
       ar: 'السلطة الحاكمة التي تمنع عدوان الناس بعضهم على بعض وتحفظ نظام الاجتماع.',
+    },
+  },
+  {
+    id: 'g-tadrij',
+    term: 'Tadrij',
+    arabic: 'التدرج',
+    transliteration: 'al-Tadrīj',
+    title: { ml: 'തദ്രീജ് (ക്രമാനുഗത പഠനം)', en: 'Gradual Pedagogical Progression', ar: 'التدرج في التعليم' },
+    definition: {
+      ml: 'വിദ്യാർഥിയുടെ ഗ്രഹണശേഷി അനുസരിച്ച് ലളിതമായ ആമുഖത്തിൽ നിന്ന് ഘട്ടം ഘട്ടമായി ആഴത്തിലുള്ള അറിവിലേക്ക് നയിക്കുന്ന രീതി.',
+      en: 'Three-stage teaching progression from general overview to detailed analysis and mastery.',
+      ar: 'الانتقال بالمتعلم في ثلاث مراحل من الإجمال إلى التفصيل والتمكن.',
+    },
+  },
+  {
+    id: 'g-mulk',
+    term: 'Mulk',
+    arabic: 'الملك',
+    transliteration: 'al-Mulk',
+    title: { ml: 'മുൽക്ക് (രാജാധികാരം)', en: 'Royal / Sovereign Authority', ar: 'الملك والسلطة السياسية' },
+    definition: {
+      ml: 'അസ്വബിയ്യയിലൂടെ നേടിയെടുക്കുന്ന പരമാധികാരവും ഭരണകൂട നേതൃത്വവും.',
+      en: 'Sovereign political rule achieved through superior Asabiyyah and institutional authority.',
+      ar: 'السلطة السياسية العليا التي تتحقق عبر العصبية الغالبة.',
+    },
+  },
+  {
+    id: 'g-naqli',
+    term: 'Al-Ulum al-Naqliyyah',
+    arabic: 'العلوم النقلية',
+    transliteration: 'al-‘Ulūm al-Naqliyyah',
+    title: { ml: 'നഖ്‌ലിയ്യ (പ്രമാണാധിഷ്ഠിത വിജ്ഞാനം)', en: 'Transmitted Religious Sciences', ar: 'العلوم النقلية' },
+    definition: {
+      ml: 'ഖുർആൻ, ഹദീസ്, ഫിഖ്ഹ് തുടങ്ങിയ മതപ്രമാണങ്ങളെ അടിസ്ഥാനമാക്കിയുള്ള വിജ്ഞാന ശാഖകൾ.',
+      en: 'Knowledge grounded in revelation and authoritative transmission (Quran, Hadith, Fiqh).',
+      ar: 'العلوم المستندة إلى الوحي والنقل الصحيح كالتفسير والحديث والفقه.',
+    },
+  },
+  {
+    id: 'g-aqli',
+    term: 'Al-Ulum al-Aqliyyah',
+    arabic: 'العلوم العقلية',
+    transliteration: 'al-‘Ulūm al-‘Aqliyyah',
+    title: { ml: 'അഖ്‌ലിയ്യ (യുക്തിപരമായ വിജ്ഞാനം)', en: 'Rational & Empirical Sciences', ar: 'العلوم العقلية' },
+    definition: {
+      ml: 'തർക്കശാസ്ത്രം, ഗണിതം, പ്രകൃതിശാസ്ത്രം, വൈദ്യശാസ്ത്രം തുടങ്ങിയ യുക്തിചിന്തയിലൂടെ നേടുന്ന ശാസ്ത്രങ്ങൾ.',
+      en: 'Universal sciences accessible through human reason and empirical observation (logic, math, physics).',
+      ar: 'العلوم المشتركة بين البشر عبر النظر العقلي والتجربة كالمنطق والرياضيات والطب.',
     },
   },
 ];

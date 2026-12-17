@@ -42,9 +42,22 @@ export const BiographyPage: React.FC = () => {
         </div>
       </div>
 
+      {/* Mobile Horizontal Quick Chapter Pills */}
+      <div className="mb-6 flex gap-2 overflow-x-auto pb-2 lg:hidden">
+        {biographySections.map((sec, idx) => (
+          <a
+            key={sec.id}
+            href={`#${sec.id}`}
+            className="shrink-0 rounded-full border border-gold-antique/35 bg-ivory-card px-3.5 py-1.5 text-xs font-semibold text-emerald-deep dark:border-night-border dark:bg-night-card dark:text-gold-antique"
+          >
+            {idx + 1}. {sec.period.split('•')[0].trim()}
+          </a>
+        ))}
+      </div>
+
       <div className="grid gap-8 lg:grid-cols-12">
-        {/* Table of Contents Sidebar */}
-        <aside className="lg:col-span-4">
+        {/* Table of Contents Sidebar (Desktop) */}
+        <aside className="hidden lg:col-span-4 lg:block">
           <div className="manuscript-card sticky top-24 p-5">
             <h2 className="mb-3 text-sm font-bold uppercase tracking-wider text-emerald-deep dark:text-gold-antique">
               {language === 'ml' ? 'അധ്യായങ്ങൾ' : language === 'ar' ? 'فصول السيرة' : 'Chapters'}

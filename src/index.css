@@ -5,6 +5,7 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
   }
 
   body {
@@ -15,11 +16,19 @@
 
 /* Subtle Islamic Geometric Pattern Overlay */
 .islamic-pattern {
-  background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23C5A059' stroke-width='0.75' stroke-opacity='0.14'%3E%3Cpath d='M40 0L50 30L80 40L50 50L40 80L30 50L0 40L30 30Z'/%3E%3Ccircle cx='40' cy='40' r='12'/%3E%3Cpath d='M0 0L20 20M80 0L60 20M0 80L20 60M80 80L60 60'/%3E%3C/g%3E%3C/svg%3E");
+  background-color: #FBF8F1;
+  background-image:
+    radial-gradient(circle at 18% 20%, rgba(200, 162, 74, 0.12), transparent 45%),
+    radial-gradient(circle at 82% 80%, rgba(11, 59, 43, 0.08), transparent 45%),
+    url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23C8A24A' stroke-width='0.75' stroke-opacity='0.14'%3E%3Cpath d='M40 0L50 30L80 40L50 50L40 80L30 50L0 40L30 30Z'/%3E%3Ccircle cx='40' cy='40' r='12'/%3E%3Cpath d='M0 0L20 20M80 0L60 20M0 80L20 60M80 80L60 60'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 .dark .islamic-pattern {
-  background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23C5A059' stroke-width='0.75' stroke-opacity='0.10'%3E%3Cpath d='M40 0L50 30L80 40L50 50L40 80L30 50L0 40L30 30Z'/%3E%3Ccircle cx='40' cy='40' r='12'/%3E%3Cpath d='M0 0L20 20M80 0L60 20M0 80L20 60M80 80L60 60'/%3E%3C/g%3E%3C/svg%3E");
+  background-color: #0A1310;
+  background-image:
+    radial-gradient(circle at 18% 20%, rgba(200, 162, 74, 0.09), transparent 45%),
+    radial-gradient(circle at 82% 80%, rgba(18, 82, 61, 0.16), transparent 45%),
+    url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23C8A24A' stroke-width='0.75' stroke-opacity='0.10'%3E%3Cpath d='M40 0L50 30L80 40L50 50L40 80L30 50L0 40L30 30Z'/%3E%3Ccircle cx='40' cy='40' r='12'/%3E%3Cpath d='M0 0L20 20M80 0L60 20M0 80L20 60M80 80L60 60'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 /* Manuscript Card Styling */
@@ -27,10 +36,14 @@
   @apply rounded-2xl bg-ivory-card shadow-manuscript border border-gold-antique/25 transition-all duration-300 dark:bg-night-card dark:shadow-manuscript-dark dark:border-gold-antique/20;
 }
 
+.manuscript-card:hover {
+  @apply border-gold-antique/45 dark:border-gold-antique/40;
+}
+
 /* Font switching by language */
 .lang-ml {
   font-family: 'Anek Malayalam', system-ui, sans-serif;
-  line-height: 1.75;
+  line-height: 1.78;
 }
 
 .lang-en {
@@ -40,7 +53,7 @@
 
 .lang-ar {
   font-family: 'Amiri', Georgia, serif;
-  line-height: 1.9;
+  line-height: 1.92;
 }
 
 /* Print styles for QR A4 Poster */
@@ -54,7 +67,7 @@
   }
   .print-poster {
     box-shadow: none !important;
-    border: 2px solid #0F3D2E !important;
+    border: 2px solid #0B3B2B !important;
     margin: 0 auto !important;
     page-break-inside: avoid;
   }

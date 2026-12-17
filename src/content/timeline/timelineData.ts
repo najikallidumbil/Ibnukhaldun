@@ -118,6 +118,25 @@ export const timelineEvents: TimelineEvent[] = [
     source: 'Al-Ta’rif',
   },
   {
+    id: 't-1365',
+    year: '1365–1366',
+    sortYear: 1365,
+    category: 'political',
+    location: { ml: 'ബെജായ', en: 'Bejaia', ar: 'بجاية' },
+    title: { ml: 'ബെജായയിലെ പ്രധാനമന്ത്രി (ഹാജിബ്) പദവി', en: 'Appointed Hajib (Prime Minister) in Bejaia', ar: 'تولي الحجابة في بجاية' },
+    summary: {
+      ml: 'ഹഫ്‌സിദ് അമീർ അബു അബ്ദുല്ലയുടെ കീഴിൽ ഹാജിബ് ആയി സേവനമനുഷ്ഠിക്കുകയും നികുതി-ഭരണ കാര്യങ്ങൾ നിയന്ത്രിക്കുകയും ചെയ്തു.',
+      en: 'Served as Hajib (chamberlain/prime minister) in Bejaia while teaching jurisprudence at the grand mosque.',
+      ar: 'شغل منصب الحجابة في بجاية مع التدريس في جامعها الكبير.',
+    },
+    details: {
+      ml: 'ഭരണകൂടത്തിലെ പ്രായോഗിക വെല്ലുവിളികളും ഗോത്ര സഖ്യങ്ങളും നേരിട്ട് പഠിക്കാൻ ഈ കാലഘട്ടം സഹായിച്ചു.',
+      en: 'Gained direct executive experience in taxation, diplomacy, and tribal coalitions.',
+      ar: 'منحته هذه التجربة خبرة عملية عميقة في الإدارة والجباية والسياسة.',
+    },
+    source: 'Al-Ta’rif bi-Ibn Khaldun',
+  },
+  {
     id: 't-1375',
     year: '1375–1379',
     sortYear: 1375,
@@ -135,6 +154,25 @@ export const timelineEvents: TimelineEvent[] = [
       ar: 'وضع فيها أسس علم العمران البشري ومنهجية التاريخ والاقتصاد السياسي.',
     },
     source: 'Al-Muqaddimah & Al-Ta’rif',
+  },
+  {
+    id: 't-1378',
+    year: '1378–1382',
+    sortYear: 1378,
+    category: 'academic',
+    location: { ml: 'ടുണീസ്', en: 'Tunis', ar: 'تونس' },
+    title: { ml: 'കിതാബുൽ ഇബറിന്റെ പൂർത്തീകരണം', en: 'Completion of Kitab al-Ibar in Tunis', ar: 'إتمام كتاب العبر في تونس' },
+    summary: {
+      ml: 'വലിയ ഗ്രന്ഥശാലകൾ ഉപയോഗപ്പെടുത്തി ലോകചരിത്രമായ കിതാബുൽ ഇബറിന്റെ പ്രധാന ഭാഗങ്ങൾ ടുണീസിൽ വെച്ച് പൂർത്തിയാക്കി.',
+      en: 'Returned to Tunis to access royal libraries and complete the bulk of his universal history, Kitab al-Ibar.',
+      ar: 'عاد إلى تونس للاستعانة بمكتباتها الكبرى وإتمام القسم الأكبر من «كتاب العبر».',
+    },
+    details: {
+      ml: 'ഹഫ്‌സിദ് സുൽത്താൻ അബുൽ അബ്ബാസിന് ഗ്രന്ഥത്തിന്റെ ആദ്യ പതിപ്പ് സമർപ്പിച്ചു.',
+      en: 'Presented an early copy of the work to Hafsid Sultan Abu al-Abbas.',
+      ar: 'قدّم نسخة من الكتاب للسلطان الحفصي أبي العباس.',
+    },
+    source: 'Al-Ta’rif bi-Ibn Khaldun',
   },
   {
     id: 't-1382',
