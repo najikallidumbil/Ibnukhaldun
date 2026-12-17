@@ -8,7 +8,19 @@ export interface LocalizedText {
 
 export interface ReferenceItem {
   citation: string;
+  author?: string;
+  title?: string;
+  publisher?: string;
+  year?: string;
+  volume?: string;
+  chapter?: string;
+  page?: string;
+  edition?: string;
+  doi?: string;
   url?: string;
+  pdfUrl?: string;
+  sourceType?: 'Primary Source' | 'Encyclopedia' | 'Journal Article' | 'Academic Book' | 'University Module' | 'Manuscript';
+  access?: 'open' | 'paywalled';
 }
 
 export interface BiographySection {

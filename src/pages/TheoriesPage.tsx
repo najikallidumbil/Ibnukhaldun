@@ -1,11 +1,13 @@
 import React from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { ArrowLeft, BookOpen, Compass, GraduationCap, Landmark, Quote, TrendingUp, Users } from 'lucide-react';
+import { CitationBlock } from '../components/CitationBlock';
 import { CivilizationCycleDiagram, TaxCurveDiagram } from '../components/InteractiveDiagrams';
 import { PageHead } from '../components/PageHead';
 import { RelatedStudyPdfs } from '../components/RelatedStudyPdfs';
 import { useLanguage } from '../context/LanguageContext';
 import { TopicPageTag } from '../content/materials/pdfStudyManifest';
+import { sciencesData } from '../content/theories/sciencesData';
 import { theoriesData } from '../content/theories/theoriesData';
 import { ui } from '../content/translations/ui';
 
@@ -64,6 +66,66 @@ export const TheoriesPage: React.FC = () => {
             </Link>
           ))}
         </div>
+
+        {/* Other Sciences & Disciplines Discussed by Ibn Khaldun */}
+        <section className="mt-14">
+          <h2 className="text-xl font-bold text-emerald-deep dark:text-gold-antique sm:text-2xl">
+            {language === 'ml'
+              ? 'ഭൂമിശാസ്ത്രം, ജനസംഖ്യ, കലകൾ, ഭാഷാശാസ്ത്രം — മറ്റു വിജ്ഞാനശാഖകളിലെ സംഭാവനകൾ'
+              : language === 'ar'
+              ? 'الجغرافيا والديموغرافيا والعمارة والصنائع واللسان في فكر ابن خلدون'
+              : 'Geography, Demography, Urban Planning, Crafts, Language & Sciences'}
+          </h2>
+          <p className="mt-1.5 text-sm text-brown-medium dark:text-ivory-parchment/80">
+            {language === 'ml'
+              ? 'ഇബ്നു ഖൽദൂന്റെ മൗലിക സംഭാവനകളും അദ്ദേഹം വിവരിച്ച പൗരാണിക ശാസ്ത്രങ്ങളും തമ്മിലുള്ള കൃത്യമായ വേർതിരിവ്.'
+              : language === 'ar'
+              ? 'تمييز علمي بين إسهامات ابن خلدون الأصيلة والموضوعات التي وصفها من التراث السابق.'
+              : 'Distinguishing Ibn Khaldun’s original analytical contributions from subjects he surveyed from earlier Islamic scholarship.'}
+          </p>
+
+          <div className="mt-6 grid gap-6 md:grid-cols-2">
+            {sciencesData.map((sc) => (
+              <article key={sc.id} className="manuscript-card p-6">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <span
+                    className={`rounded-full px-2.5 py-0.5 text-[11px] font-bold ${
+                      sc.contributionType === 'original'
+                        ? 'bg-emerald-deep text-ivory-warm dark:bg-gold-antique dark:text-night-bg'
+                        : 'bg-gold-soft text-brown-dark dark:bg-night-surface dark:text-gold-antique'
+                    }`}
+                  >
+                    {sc.contributionType === 'original'
+                      ? language === 'ml'
+                        ? 'മൗലിക സംഭാവന'
+                        : language === 'ar'
+                        ? 'إسهام أصيل'
+                        : 'Original Contribution'
+                      : language === 'ml'
+                      ? 'ചരിത്രപരമായ വിവരണം + വിശകലനം'
+                      : language === 'ar'
+                      ? 'عرض وتحليل'
+                      : 'Surveyed & Contextualized'}
+                  </span>
+                  <span className="font-arabic text-sm font-bold text-brown-light dark:text-gold-soft">
+                    {sc.arabicTitle}
+                  </span>
+                </div>
+
+                <h3 className="mt-3 text-lg font-bold text-brown-dark dark:text-ivory-warm">
+                  {t(sc.title)}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-brown-medium dark:text-ivory-parchment/85">
+                  {t(sc.summary)}
+                </p>
+                <div className="mt-3 rounded-xl bg-ivory-parchment/75 p-3.5 text-xs leading-relaxed text-brown-dark dark:bg-night-surface dark:text-ivory-parchment/90">
+                  {t(sc.distinctionNote)}
+                </div>
+                <CitationBlock references={sc.references} />
+              </article>
+            ))}
+          </div>
+        </section>
       </div>
     );
   }
@@ -186,17 +248,7 @@ export const TheoriesPage: React.FC = () => {
           </ul>
         </div>
 
-        {/* Academic Sources */}
-        <div className="mt-6 border-t border-gold-antique/20 pt-4">
-          <h3 className="text-xs font-bold uppercase tracking-wider text-brown-light dark:text-gold-antique">
-            {t(ui.sections.references)}
-          </h3>
-          <ul className="mt-2 space-y-1 text-xs text-brown-light dark:text-ivory-parchment/70">
-            {activeTheory.sources.map((s, i) => (
-              <li key={i}>• {s.citation}</li>
-            ))}
-          </ul>
-        </div>
+        <CitationBlock references={activeTheory.sources} />
       </div>
 
       {/* Interactive Diagrams for Sociology, Political Science, Economics */}

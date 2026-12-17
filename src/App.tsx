@@ -12,7 +12,9 @@ import { HomePage } from './pages/HomePage';
 import { LearnPage } from './pages/LearnPage';
 import { LibraryPage } from './pages/LibraryPage';
 import { MaterialsPage } from './pages/MaterialsPage';
+import { MuqaddimahPage } from './pages/MuqaddimahPage';
 import { QrPage } from './pages/QrPage';
+import { QuotationsPage } from './pages/QuotationsPage';
 import { RelevancePage } from './pages/RelevancePage';
 import { ResearchPage } from './pages/ResearchPage';
 import { SearchPage } from './pages/SearchPage';
@@ -35,6 +37,8 @@ export const App: React.FC = () => {
                 <Route path="/map" element={<TravelMapPage />} />
                 <Route path="/timeline" element={<TimelinePage />} />
                 <Route path="/library" element={<LibraryPage />} />
+                <Route path="/muqaddimah" element={<MuqaddimahPage />} />
+                <Route path="/quotations" element={<QuotationsPage />} />
                 <Route path="/theories" element={<TheoriesPage />} />
                 <Route path="/theories/:slug" element={<TheoriesPage />} />
                 <Route path="/videos" element={<VideosPage />} />

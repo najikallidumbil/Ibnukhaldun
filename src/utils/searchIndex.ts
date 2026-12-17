@@ -3,8 +3,10 @@ import { booksData } from '../content/books/booksData';
 import { educationTopics } from '../content/education/educationData';
 import { glossaryTerms } from '../content/learn/learnData';
 import { pdfStudyManifest } from '../content/materials/pdfStudyManifest';
+import { muqaddimahChapters } from '../content/muqaddimahData';
 import { researchPapers } from '../content/research/researchData';
 import { driveResources } from '../content/resourcesManifest';
+import { sciencesData } from '../content/theories/sciencesData';
 import { theoriesData } from '../content/theories/theoriesData';
 import { timelineEvents } from '../content/timeline/timelineData';
 import { videosData } from '../content/videos/videosData';
@@ -63,6 +65,28 @@ export function buildSearchIndex(lang: Language): SearchResultItem[] {
       snippet: th.beginnerSummary[lang],
       route: `/theories/${th.slug}`,
       searchBlob: `${th.title.ml} ${th.title.en} ${th.title.ar} ${th.subtitle.ml} ${th.subtitle.en} ${th.subtitle.ar} ${th.beginnerSummary.ml} ${th.beginnerSummary.en} ${th.beginnerSummary.ar}`.toLowerCase(),
+    });
+  });
+
+  muqaddimahChapters.forEach((ch) => {
+    items.push({
+      id: `muq-${ch.id}`,
+      category: 'Articles',
+      title: ch.title[lang],
+      snippet: ch.introduction[lang],
+      route: '/muqaddimah',
+      searchBlob: `${ch.arabicTitle} ${ch.title.ml} ${ch.title.en} ${ch.title.ar} ${ch.introduction.ml} ${ch.introduction.en} ${ch.introduction.ar}`.toLowerCase(),
+    });
+  });
+
+  sciencesData.forEach((sc) => {
+    items.push({
+      id: `sci-${sc.id}`,
+      category: 'Theories',
+      title: sc.title[lang],
+      snippet: sc.summary[lang],
+      route: '/theories',
+      searchBlob: `${sc.arabicTitle} ${sc.title.ml} ${sc.title.en} ${sc.title.ar} ${sc.summary.ml} ${sc.summary.en} ${sc.summary.ar}`.toLowerCase(),
     });
   });
 

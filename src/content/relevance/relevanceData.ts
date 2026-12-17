@@ -41,6 +41,153 @@ export const contemporaryAreas = [
 
 export const thinkerComparisons: ContemporaryThinker[] = [
   {
+    id: 'aristotle',
+    name: 'Aristotle',
+    era: '384–322 BCE',
+    field: { ml: 'ഗ്രീക്ക് തത്ത്വചിന്തയും രാഷ്ട്രമീമാംസയും', en: 'Classical Philosophy & Politics', ar: 'الفلسفة والسياسة الكلاسيكية' },
+    similarities: {
+      ml: '"മനുഷ്യൻ പ്രകൃത്യാ സാമൂഹിക ജീവിയാണ്" എന്ന തത്ത്വം; ഭരണരൂപങ്ങളുടെ വർഗ്ഗീകരണം; പ്രായോഗിക യുക്തിക്ക് നൽകിയ പ്രാധാന്യം.',
+      en: 'Shared the foundational premise that "human beings are political/social by nature" and analyzed constitutional/political cycles.',
+      ar: 'اشتركا في مبدأ «الإنسان مدني بالطبع»، وفي تحليل أنماط الحكم وتقلباتها.',
+    },
+    differences: {
+      ml: 'അരിസ്റ്റോട്ടിൽ നഗരരാഷ്ട്രത്തിലെ (Polis) ആദർശ ധാർമ്മികതയിൽ ശ്രദ്ധിച്ചപ്പോൾ, ഇബ്നു ഖൽദൂൻ സാമ്രാജ്യങ്ങളുടെയും ഗോത്രങ്ങളുടെയും ചരിത്രപരമായ സാമൂഹിക നിയമങ്ങളിലാണ് (ഇൽമുൽ ഉംറാൻ) ഊന്നിയത്.',
+      en: 'Aristotle focused on ethical ideals of the Greek polis; Ibn Khaldun analyzed empirical, historical dynamics of tribal-urban empires.',
+      ar: 'ركز أرسطو على المدينة الفاضلة والمثل الأخلاقية، بينما درس ابن خلدون القوانين التاريخية والاجتماعية للدول.',
+    },
+    intellectualInfluence: {
+      ml: 'രേഖപ്പെടുത്തിയ സ്വാധീനം: അരിസ്റ്റോട്ടിലിന്റെ തർക്കശാസ്ത്രവും (Organon) "മനുഷ്യൻ പ്രകൃത്യാ സാമൂഹിക ജീവിയാണ്" എന്ന ആശയവും അറബി വിവർത്തനങ്ങളിലൂടെ ഇബ്നു ഖൽദൂൻ നേരിട്ട് പഠിക്കുകയും ഉദ്ധരിക്കുകയും ചെയ്തു.',
+      en: 'Documented direct engagement: Ibn Khaldun explicitly cited Aristotle’s Politics-derived maxim and mastered Aristotelian logic in Arabic.',
+      ar: 'تأثير مباشر موثق: استشهد ابن خلدون بأرسطو صراحة وأتقن المنطق الأرسطي.',
+    },
+  },
+  {
+    id: 'al-farabi',
+    name: 'Al-Farabi',
+    era: '872–950',
+    field: { ml: 'ഇസ്ലാമിക രാഷ്ട്രീയ തത്ത്വചിന്ത', en: 'Islamic Political Philosophy', ar: 'الفلسفة السياسية الإسلامية' },
+    similarities: {
+      ml: 'മനുഷ്യ സഹകരണത്തിന്റെ അനിവാര്യത; നാഗരികതയുടെയും നേതൃത്വത്തിന്റെയും വർഗ്ഗീകരണം.',
+      en: 'Both recognized human interdependence as the root of cities and analyzed political leadership.',
+      ar: 'اتفقا على ضرورة التعاون الإنساني لنشوء المدن وأهمية القيادة السياسية.',
+    },
+    differences: {
+      ml: 'അൽ-ഫാറാബി "ആദർശ നഗരത്തെ" (അൽ-മദീനത്തുൽ ഫാളില) വിഭാവനം ചെയ്തപ്പോൾ, ഇബ്നു ഖൽദൂൻ ആദർശത്തിനപ്പുറം ചരിത്രത്തിൽ യഥാർത്ഥത്തിൽ സംഭവിക്കുന്ന രാഷ്ട്രീയ യാഥാർത്ഥ്യങ്ങളെ പഠിച്ചു.',
+      en: 'Al-Farabi constructed a normative "Virtuous City"; Ibn Khaldun rejected utopian theorizing in favor of empirical historical sociology.',
+      ar: 'تخيل الفارابي «المدينة الفاضلة» المعيارية، بينما ركّز ابن خلدون على الواقع التاريخي والسياسي الفعلي.',
+    },
+    intellectualInfluence: {
+      ml: 'രേഖപ്പെടുത്തിയ സ്വാധീനം: അൽ-മുഖദ്ദിമയിൽ അൽ-ഫാറാബിയുടെ രാഷ്ട്രീയ കൃതികളെ ഇബ്നു ഖൽദൂൻ പരാമർശിക്കുകയും അവയിൽ നിന്ന് വ്യത്യസ്തമായ ശാസ്ത്രീയ രീതി സ്വീകരിക്കുകയും ചെയ്യുന്നു.',
+      en: 'Documented engagement: Ibn Khaldun explicitly referenced al-Farabi’s political philosophy to distinguish his own empirical science.',
+      ar: 'إحالة موثقة: ناقش ابن خلدون آراء الفارابي في السياسة المدنية وميّز منهجه الواقعي عنها.',
+    },
+  },
+  {
+    id: 'ibn-sina',
+    name: 'Ibn Sina (Avicenna)',
+    era: '980–1037',
+    field: { ml: 'തത്ത്വചിന്ത, തർക്കശാസ്ത്രം, വൈദ്യം', en: 'Philosophy, Logic & Medicine', ar: 'الفلسفة والمنطق والطب' },
+    similarities: {
+      ml: 'തർക്കശാസ്ത്രപരമായ കൃത്യത; പ്രവചനത്തിന്റെയും മാനുഷിക ബുദ്ധിയുടെയും വിശകലനം.',
+      en: 'Shared rigorous logical method and psychological-epistemological analysis of human cognition.',
+      ar: 'اشتركا في الصرامة المنطقية وتحليل قوى النفس والإدراك البشري.',
+    },
+    differences: {
+      ml: 'ഇബ്നു സീനയുടെ അതിഭൗതിക തത്ത്വചിന്തയെ (Metaphysics) ഇബ്നു ഖൽദൂൻ വിമർശിക്കുകയും ബുദ്ധിയുടെ പരിധികൾ ചൂണ്ടിക്കാണിക്കുകയും ചെയ്തു.',
+      en: 'Ibn Khaldun critiqued Ibn Sina’s metaphysical certainty, arguing empirical observation cannot prove transcendent realities.',
+      ar: 'نقد ابن خلدون غلو ابن سينا في الإلهيات المجردة ومحدودية البرهان العقلي فيها.',
+    },
+    intellectualInfluence: {
+      ml: 'രേഖപ്പെടുത്തിയ സ്വാധീനം: ഇബ്നു സീനയുടെ "അശ്ശിഫാഅ്", "അൽ-ഇശാറാത്ത്" എന്നിവ ഇബ്നു ഖൽദൂൻ അൽ-ആബിലിയുടെ കീഴിൽ പഠിക്കുകയും അൽ-മുഖദ്ദിമയിൽ ചർച്ച ചെയ്യുകയും ചെയ്തു.',
+      en: 'Documented direct study: Ibn Khaldun studied Ibn Sina’s works under al-Abili and engaged with them in Book VI.',
+      ar: 'تأثير ودراسة موثقة: درس مؤلفات ابن سينا على يد الآبلي وناقشها في الباب السادس.',
+    },
+  },
+  {
+    id: 'al-ghazali',
+    name: 'Al-Ghazali',
+    era: '1058–1111',
+    field: { ml: 'ദൈവശാസ്ത്രം, കർമ്മശാസ്ത്രം, സൂഫിസം', en: 'Theology, Law & Sufism', ar: 'الكلام والفقه والتصوف' },
+    similarities: {
+      ml: 'തത്ത്വചിന്തകരുടെ അതിഭൗതിക വാദങ്ങളോടുള്ള വിമർശനം; ധാർമ്മിക സൂഫിസത്തോടുള്ള ആദരവ്; മതവും യുക്തിയും തമ്മിലുള്ള സമന്വയം.',
+      en: 'Both critiqued philosophers’ metaphysical overreach while respecting empirical sciences and ethical Sufism.',
+      ar: 'التقيا في نقد تهافت الفلاسفة وتقدير التصوف السني والعلوم العملية.',
+    },
+    differences: {
+      ml: 'അൽ-ഗസ്സാലി ആത്മീയ നവീകരണത്തിൽ (ഇഹ്‌യാഅ്) ശ്രദ്ധിച്ചപ്പോൾ, ഇബ്നു ഖൽദൂൻ ചരിത്ര-സാമൂഹിക ശാസ്ത്രത്തിന്റെ നിർമ്മാണത്തിലാണ് ശ്രദ്ധിച്ചത്.',
+      en: 'Al-Ghazali focused on spiritual revival; Ibn Khaldun built an empirical science of society and statecraft.',
+      ar: 'ركّز الغزالي على الإحياء الديني والروحي، بينما أسس ابن خلدون علم الاجتماع والسياسة التاريخية.',
+    },
+    intellectualInfluence: {
+      ml: 'രേഖപ്പെടുത്തിയ സ്വാധീനം: അൽ-മുഖദ്ദിമയിലും ശിഫാഉസ്സാഇലിലും അൽ-ഗസ്സാലിയെ ഇബ്നു ഖൽദൂൻ ആദരവോടെ ഉദ്ധരിക്കുന്നു.',
+      en: 'Documented direct influence: Cited favorably in both Al-Muqaddimah and Shifa’ al-Sa’il.',
+      ar: 'تأثير مباشر موثق في المقدمة وشفاء السائل.',
+    },
+  },
+  {
+    id: 'ibn-rushd',
+    name: 'Ibn Rushd (Averroes)',
+    era: '1126–1198',
+    field: { ml: 'അൻഡലൂസിയൻ തത്ത്വചിന്തയും മാലികി നിയമവും', en: 'Andalusian Philosophy & Maliki Law', ar: 'الفلسفة والفقه المالكي' },
+    similarities: {
+      ml: 'അൻഡലൂസിയൻ-മാലികി പണ്ഡിത പാരമ്പര്യം; കാരണ-കാര്യ ബന്ധങ്ങളിലുള്ള (Causality) യുക്തിപരമായ സമീപനം.',
+      en: 'Shared Maghribi-Andalusian Maliki heritage and commitment to causal explanation in natural and human affairs.',
+      ar: 'اشتركا في المدرسة المالكية الأندلسية والمنهج العقلي القائم على السببية.',
+    },
+    differences: {
+      ml: 'ഇബ്നു റുഷ്ദ് അരിസ്റ്റോട്ടിലിന്റെ വ്യാഖ്യാതാവായി നിന്നപ്പോൾ, ഇബ്നു ഖൽദൂൻ പാരമ്പര്യ ഗ്രീക്ക് തത്ത്വചിന്തയെ മറികടന്ന് പുതിയ സാമൂഹ്യശാസ്ത്രം സൃഷ്ടിച്ചു.',
+      en: 'Ibn Rushd defended Aristotelian philosophy; Ibn Khaldun shifted focus from metaphysics to historical sociology.',
+      ar: 'دافع ابن رشد عن الفلسفة الأرسطية، بينما تجاوزها ابن خلدون نحو تأسيس علم العمران.',
+    },
+    intellectualInfluence: {
+      ml: 'രേഖപ്പെടുത്തിയ സ്വാധീനം: ഇബ്നു റുഷ്ദിന്റെ സംഗ്രഹങ്ങൾ (Talkhis) ഇബ്നു ഖൽദൂൻ പഠിക്കുകയും അദ്ദേഹത്തിന്റെ ചിന്തകളോട് സംവദിക്കുകയും ചെയ്തു.',
+      en: 'Documented engagement: Ibn Khaldun studied Ibn Rushd’s logical and philosophical commentaries in Fez and Tunis.',
+      ar: 'تأثير موثق: درس ابن خلدون شروح ابن رشد وتلخيصاته في تونس وفاس.',
+    },
+  },
+  {
+    id: 'machiavelli',
+    name: 'Niccolò Machiavelli',
+    era: '1469–1527',
+    field: { ml: 'രാഷ്ട്രീയ യാഥാർത്ഥ്യവാദം', en: 'Political Realism', ar: 'الواقعية السياسية' },
+    similarities: {
+      ml: 'അധികാരം എങ്ങനെ നേടുകയും നഷ്ടപ്പെടുകയും ചെയ്യുന്നുവെന്നതിന്റെ യാഥാർത്ഥ്യബോധത്തോടെയുള്ള (Realist) വിശകലനം.',
+      en: 'Both stripped away idealized moralizing to analyze how political power is actually won, held, and lost.',
+      ar: 'اتفقا في التحليل الواقعي للسلطة السياسية بعيداً عن المثاليات المجردة.',
+    },
+    differences: {
+      ml: 'മക്കിയവെല്ലി വ്യക്തിഗത ഭരണാധികാരിയുടെ തന്ത്രങ്ങളിൽ (The Prince) ശ്രദ്ധിച്ചപ്പോൾ, ഇബ്നു ഖൽദൂൻ സാമൂഹിക ഐക്യത്തെയും (അസ്വബിയ്യ) സാമ്പത്തിക നീതിയെയും അടിസ്ഥാനമാക്കി.',
+      en: 'Machiavelli advised individual princes on tactical survival; Ibn Khaldun embedded politics in broader social solidarity, economics, and justice.',
+      ar: 'ركّز مكيافيلي على دهاء الأمير الفرد، بينما ربط ابن خلدون السياسة بالعصبية والاقتصاد والعدل.',
+    },
+    intellectualInfluence: {
+      ml: 'നേരിട്ടുള്ള സ്വാധീനം രേഖപ്പെടുത്തിയിട്ടില്ല; ഇബ്നു ഖൽദൂൻ മക്കിയവെല്ലിക്ക് ഒരു നൂറ്റാണ്ട് മുമ്പ് ജീവിച്ചിരുന്നു.',
+      en: 'No documented direct influence; Ibn Khaldun preceded Machiavelli by a century.',
+      ar: 'لا تأثير مباشر موثق؛ فقد سبقه ابن خلدون بقرن كامل.',
+    },
+  },
+  {
+    id: 'montesquieu',
+    name: 'Montesquieu',
+    era: '1689–1755',
+    field: { ml: 'നിയമതത്ത്വചിന്തയും സാമൂഹ്യശാസ്ത്രവും', en: 'Political Sociology & Law', ar: 'فلسفة القوانين والاجتماع السياسي' },
+    similarities: {
+      ml: 'ഭൂമിശാസ്ത്രം, കാലാവസ്ഥ, സാമൂഹിക ആചാരങ്ങൾ എന്നിവ നിയമങ്ങളെയും ഭരണകൂടത്തെയും എങ്ങനെ സ്വാധീനിക്കുന്നു എന്ന താരതമ്യ പഠനം.',
+      en: 'Both analyzed how climate, geography, commerce, and social mores shape political institutions and laws.',
+      ar: 'درس كلاهما أثر المناخ والجغرافيا والعادات في تشكيل القوانين وأنظمة الحكم.',
+    },
+    differences: {
+      ml: 'മോണ്ടെസ്ക്യൂ അധികാര വിഭജനത്തിലും (Separation of Powers) ഭരണഘടനയിലും ശ്രദ്ധിച്ചപ്പോൾ, ഇബ്നു ഖൽദൂൻ രാജവംശങ്ങളുടെ ചാക്രിക ഉയർച്ചതാഴ്ചകളിൽ ശ്രദ്ധിച്ചു.',
+      en: 'Montesquieu championed constitutional separation of powers; Ibn Khaldun analyzed dynastic cycles.',
+      ar: 'دعا مونتسكيو إلى فصل السلطات، بينما حلل ابن خلدون دورات الدول والعصبية.',
+    },
+    intellectualInfluence: {
+      ml: 'നേരിട്ടുള്ള സ്വാധീനം രേഖപ്പെടുത്തിയിട്ടില്ല; സ്വതന്ത്രമായ ബൗദ്ധിക സമാന്തരങ്ങളാണ്.',
+      en: 'No documented direct influence; parallel sociological inquiries.',
+      ar: 'لا يوجد تأثير مباشر موثق؛ بل تقارب منهجي مستقل.',
+    },
+  },
+  {
     id: 'adam-smith',
     name: 'Adam Smith',
     era: '1723–1790',
@@ -185,6 +332,36 @@ export const thinkerComparisons: ContemporaryThinker[] = [
       ml: 'രേഖപ്പെടുത്തിയ ബൗദ്ധിക കടപ്പാട്: "ലാഫർ കർവ്" താൻ കണ്ടുപിടിച്ചതല്ലെന്നും 14-ാം നൂറ്റാണ്ടിൽ ഇബ്നു ഖൽദൂൻ ഇത് വ്യക്തമായി വിവരിച്ചിട്ടുണ്ടെന്നും ആർതർ ലാഫർ പരസ്യമായി സമ്മതിച്ചിട്ടുണ്ട്.',
       en: 'Documented acknowledgment: Arthur Laffer explicitly credited Ibn Khaldun (alongside Keynes) in his 2004 essay "The Laffer Curve: Past, Present, and Future," noting he did not invent the concept.',
       ar: 'اعتراف موثق: أقرّ آرثر لافر صراحة في مقالاته بأن ابن خلدون سبقه إلى هذه النظرية في القرن الرابع عشر.',
+    },
+  },
+];
+
+
+export const criticalStudiesData = [
+  {
+    id: 'crit-strengths-limits',
+    title: {
+      ml: 'ഇബ്നു ഖൽദൂൻ സിദ്ധാന്തങ്ങളുടെ ശക്തിയും പരിമിതികളും',
+      en: 'Strengths & Scholarly Limitations of Ibn Khaldun’s Theories',
+      ar: 'نقاط القوة والحدود النقدية لنظريات ابن خلدون',
+    },
+    summary: {
+      ml: 'സാമൂഹിക കാരണ-കാര്യ ബന്ധങ്ങൾ, നികുതി-വരുമാന ബന്ധം, ചരിത്ര വിമർശനം എന്നിവ അദ്ദേഹത്തിന്റെ മൗലിക ശക്തികളാണ്. എന്നാൽ 120 വർഷത്തെ രാജവംശ ചക്രം, ഗോത്ര-കേന്ദ്രീകൃത അധികാര മാതൃക, മധ്യകാല കാലാവസ്ഥാ സിദ്ധാന്തം എന്നിവ എല്ലാ കാലഘട്ടങ്ങൾക്കും സാർവ്വത്രികമായി ബാധകമല്ലെന്ന് ആധുനിക പണ്ഡിതർ വിലയിരുത്തുന്നു.',
+      en: 'While his causal historiography, fiscal analysis, and sociology of solidarity remain landmark achievements, modern scholars (e.g., Robert Irwin, Aziz Al-Azmeh) note that his 120-year dynastic cycle reflects 14th-century Maghribi conditions and that his climatic determinism is scientifically outdated.',
+      ar: 'رغم ريادته في التعليل التاريخي والاقتصاد والاجتماع، ينبه الباحثون المعاصرون إلى أن دورة الـ١٢٠ عاماً تعكس واقع المغرب في القرن الرابع عشر، وأن بعض التعميمات المناخية قد تجاوزها العلم الحديث.',
+    },
+  },
+  {
+    id: 'crit-reception',
+    title: {
+      ml: 'ഇസ്ലാമിക ലോകത്തും പാശ്ചാത്യ അക്കാദമിക ലോകത്തുമുള്ള സ്വീകാര്യത',
+      en: 'Reception in the Islamic World & Western Academia',
+      ar: 'تلقي فكر ابن خلدون في العالم الإسلامي والغرب',
+    },
+    summary: {
+      ml: '16–18 നൂറ്റാണ്ടുകളിൽ ഒട്ടോമൻ ചരിത്രകാരന്മാർ (മുസ്തഫ നഈമ, കാതിബ് ചെലബി) അൽ-മുഖദ്ദിമയെ ഭരണതന്ത്ര ഗ്രന്ഥമായി പഠിച്ചു. 19-ാം നൂറ്റാണ്ടിൽ അറബ് നവോത്ഥാന നായകരായ അൽ-തഹ്താവിയും മുഹമ്മദ് അബ്ദുവും ഇബ്നു ഖൽദൂനെ പുനരുദ്ധരിച്ചു. യൂറോപ്പിൽ സിൽവെസ്റ്റർ ഡി സാസി, ഡി സ്ലെയ്ൻ, ടോയ്ൻബി, റോസെന്താൽ എന്നിവരിലൂടെ ആഗോള പ്രശസ്തി നേടി.',
+      en: 'Ottoman historians (Katip Çelebi, Mustafa Naima) adopted Ibn Khaldun’s dynastic cycle in the 17th–18th centuries; 19th-century Arab reformers (al-Tahtawi, Muhammad Abduh) revived Al-Muqaddimah; and European/American scholars (de Slane, Toynbee, Rosenthal) established him as a global classic.',
+      ar: 'احتفى المؤرخون العثمانيون كحاجي خليفة ومصطفى نعيمة بالمقدمة، وأعاد رواد النهضة العربية كالطهطاوي ومحمد عبده قراءتها، ثم ترجمت إلى اللغات الأوروبية لتصبح مرجعاً عالمياً.',
     },
   },
 ];

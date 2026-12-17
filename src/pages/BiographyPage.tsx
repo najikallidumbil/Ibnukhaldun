@@ -1,10 +1,12 @@
 import React from 'react';
 import { Bookmark, CheckCircle2, Info } from 'lucide-react';
+import { CitationBlock } from '../components/CitationBlock';
 import { PageHead } from '../components/PageHead';
 import { RelatedStudyPdfs } from '../components/RelatedStudyPdfs';
 import { useLanguage } from '../context/LanguageContext';
 import { useStudy } from '../context/StudyContext';
 import { biographySections } from '../content/biography/biographyData';
+import { historicalBackgroundData } from '../content/biography/historicalBackgroundData';
 import { ui } from '../content/translations/ui';
 
 export const BiographyPage: React.FC = () => {
@@ -140,19 +142,39 @@ export const BiographyPage: React.FC = () => {
                   </div>
                 )}
 
-                <div className="mt-6 border-t border-gold-antique/20 pt-4">
-                  <h3 className="text-xs font-bold uppercase tracking-wider text-brown-light dark:text-gold-antique">
-                    {t(ui.sections.references)}
-                  </h3>
-                  <ul className="mt-2 space-y-1 text-xs text-brown-light dark:text-ivory-parchment/70">
-                    {sec.references.map((ref, idx) => (
-                      <li key={idx}>• {ref.citation}</li>
-                    ))}
-                  </ul>
-                </div>
+                <CitationBlock references={sec.references} />
               </article>
             );
           })}
+
+          {/* 14th-Century Historical Background */}
+          <section className="pt-4">
+            <h2 className="mb-4 text-xl font-bold text-emerald-deep dark:text-gold-antique sm:text-2xl">
+              {language === 'ml'
+                ? '14-ാം നൂറ്റാണ്ടിലെ ചരിത്രപശ്ചാത്തലവും രാജവംശങ്ങളും'
+                : language === 'ar'
+                ? 'السياق التاريخي والسياسي في القرن الرابع عشر'
+                : '14th-Century Historical & Political Background'}
+            </h2>
+            <div className="space-y-6">
+              {historicalBackgroundData.map((hb) => (
+                <article key={hb.id} className="manuscript-card p-6 sm:p-8">
+                  <span className="text-xs font-bold text-gold-muted dark:text-gold-antique">
+                    {t(hb.subtitle)}
+                  </span>
+                  <h3 className="mt-1 text-xl font-bold text-emerald-deep dark:text-ivory-warm">
+                    {t(hb.title)}
+                  </h3>
+                  <div className="mt-4 space-y-3 text-base leading-relaxed text-brown-medium dark:text-ivory-parchment/85">
+                    {hb.content.map((p, idx) => (
+                      <p key={idx}>{t(p)}</p>
+                    ))}
+                  </div>
+                  <CitationBlock references={hb.references} />
+                </article>
+              ))}
+            </div>
+          </section>
         </div>
       </div>
 

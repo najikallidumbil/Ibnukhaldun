@@ -18,6 +18,8 @@ export const ui = {
     map: { ml: 'യാത്രാ ഭൂപടം', en: 'Travel Map', ar: 'خريطة الرحلات' },
     timeline: { ml: 'കാലരേഖ', en: 'Timeline', ar: 'الخط الزمني' },
     library: { ml: 'ഡിജിറ്റൽ ലൈബ്രറി', en: 'Digital Library', ar: 'المكتبة الرقمية' },
+    muqaddimah: { ml: 'അൽ-മുഖദ്ദിമ (6 അധ്യായങ്ങൾ)', en: 'Al-Muqaddimah Study', ar: 'دراسة المقدمة' },
+    quotations: { ml: 'ഉദ്ധരണികൾ', en: 'Quotations', ar: 'المختارات' },
     theories: { ml: 'ചിന്തകളും സിദ്ധാന്തങ്ങളും', en: 'Theories', ar: 'النظريات' },
     videos: { ml: 'വീഡിയോ ലൈബ്രറി', en: 'Videos', ar: 'مكتبة الفيديو' },
     documentary: { ml: 'ഡോക്യുമെന്ററി', en: 'Documentary', ar: 'الوثائقي' },

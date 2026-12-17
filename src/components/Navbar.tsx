@@ -34,6 +34,8 @@ export const Navbar: React.FC = () => {
   ];
 
   const secondaryLinks = [
+    { to: '/muqaddimah', label: ui.nav.muqaddimah },
+    { to: '/quotations', label: ui.nav.quotations },
     { to: '/education', label: ui.nav.education },
     { to: '/videos', label: ui.nav.videos },
     { to: '/documentary', label: ui.nav.documentary },
