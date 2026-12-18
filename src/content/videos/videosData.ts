@@ -26,7 +26,7 @@ export const videosData: VideoItem[] = [
       en: 'Ibn Khaldun: Life and Intellectual Legacy (Malayalam AI Documentary)',
       ar: 'ابن خلدون: حياته وإسهاماته الفكرية (وثائقي قصير)',
     },
-    channel: 'English Improve',
+    channel: '',
     language: 'ml',
     category: 'Documentaries',
     description: {

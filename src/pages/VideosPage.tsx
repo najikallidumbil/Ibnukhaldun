@@ -122,9 +122,11 @@ export const VideosPage: React.FC = () => {
                   <h2 className="mt-2 text-base font-bold text-brown-dark dark:text-ivory-warm">
                     {t(vid.title)}
                   </h2>
-                  <p className="mt-1 text-xs font-medium text-brown-light dark:text-ivory-parchment/70">
-                    {vid.channel}
-                  </p>
+                  {vid.channel && (
+                    <p className="mt-1 text-xs font-medium text-brown-light dark:text-ivory-parchment/70">
+                      {vid.channel}
+                    </p>
+                  )}
                   <p className="mt-2 text-sm text-brown-medium dark:text-ivory-parchment/80">
                     {t(vid.description)}
                   </p>

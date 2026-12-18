@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://najikallidumbil.github.io/Ibnukhaldun/sitemap.xml
+Sitemap: https://ibnukhaldun-3t7i.vercel.app/sitemap.xml

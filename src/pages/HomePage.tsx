@@ -453,7 +453,9 @@ export const HomePage: React.FC = () => {
                   <h3 className="mt-2 text-base font-bold text-brown-dark dark:text-ivory-warm">
                     {t(vid.title)}
                   </h3>
-                  <p className="mt-1 text-xs text-brown-light dark:text-ivory-parchment/70">{vid.channel}</p>
+                  {vid.channel && (
+                    <p className="mt-1 text-xs text-brown-light dark:text-ivory-parchment/70">{vid.channel}</p>
+                  )}
                 </div>
               </Link>
             ))}

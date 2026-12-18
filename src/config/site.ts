@@ -4,7 +4,7 @@
  * Never use localhost for final printed QR codes.
  */
 export const siteConfig = {
-  productionUrl: 'https://najikallidumbil.github.io/Ibnukhaldun/',
+  productionUrl: 'https://ibnukhaldun-3t7i.vercel.app/',
   repoUrl: 'https://github.com/najikallidumbil/Ibnukhaldun',
   googleDriveFolderUrl: 'https://drive.google.com/drive/folders/1jph4pkAgprKutx89NSHvozsDlUaK8yP0',
   title: {
